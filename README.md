@@ -51,8 +51,8 @@ Pass `--config-name paper_lih` for the LiH Supporting Information run.
 
 ### Slurm
 
-Adjust the partition, node, and GPU requests in
-[`scripts/train_paper.sbatch`](scripts/train_paper.sbatch) for your cluster.
+Add your cluster's partition or account directives and adjust the GPU resource
+request in [`scripts/train_paper.sbatch`](scripts/train_paper.sbatch) as needed.
 The script checks the GPU setup before starting training.
 
 ```bash

@@ -13,4 +13,3 @@ slurm_logs/
 *.hdf5
 *-pyscf.chk
 *_metadata.json
-!paper/artifacts/orbital_metadata.json

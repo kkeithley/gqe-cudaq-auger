@@ -1,8 +1,6 @@
 #!/usr/bin/env bash
 #SBATCH --job-name=gqe-auger-paper
-#SBATCH --partition=batch
-#SBATCH --nodelist=gs01
-#SBATCH --gres=gpu:h200:1
+#SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=64G
 #SBATCH --time=3-00:00:00

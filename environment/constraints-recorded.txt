@@ -1,5 +1,4 @@
-# Recorded shared environment; constraints only, not a standalone install list.
-# Unrelated local editable installs were omitted.
+# Version constraints recorded for the manuscript training environment.
 aiohappyeyeballs==2.6.1
 aiohttp==3.13.5
 aiosignal==1.4.0

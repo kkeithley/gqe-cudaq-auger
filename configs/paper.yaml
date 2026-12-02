@@ -1,4 +1,4 @@
-# Paper-run settings. Backend and Lightning precision follow the upstream code.
+# H2O ground-state GQE training configuration.
 energy_estimator:
   mpi: false
   params:
