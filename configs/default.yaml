@@ -1,0 +1,30 @@
+project: 
+  name: gqe-cudaq
+exp_tag: default-${now:%Y-%m-%d-%H-%M-%S}
+output: outputs/${project.name}/${exp_tag}
+
+hydra:
+  run:
+    dir: ${output}
+  output_subdir: hydra
+
+wandb: 
+  project: ${project.name}
+  name: ${exp_tag}
+  dir: ${output}
+
+ngates: 60
+reference_keys: ["hf_energy", "R-CASCI", "R-CCSD"]
+
+energy_estimator:
+  spec: "cudaq"
+  mpi: false
+  params: [0.003125, -0.003125, 0.00625, -0.00625, 0.0125, -0.0125, 0.025, -0.025, 0.05, -0.05, 0.1, -0.1]
+
+defaults:
+  - model: gpt2
+  - molecule: n2
+  - trainer: default
+  - _self_
+
+vocab_size: 0 # Dummy, will be overwritten in factory.py

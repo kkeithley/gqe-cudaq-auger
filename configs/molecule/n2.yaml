@@ -1,0 +1,5 @@
+_target_: gqe_cudaq.molecule.Molecule
+geometry: [['N', [0., 0., 0.]], ['N', [0., 0., 1.1]]]
+basis: 'sto-3g'
+nele_cas: 6
+norb_cas: 6

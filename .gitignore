@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+outputs/
+runs/
+wandb/
+slurm_logs/
+*.log
+*.ckpt
+*.pkl
+*.hdf5
+*-pyscf.chk
+*_metadata.json
+!paper/artifacts/orbital_metadata.json
